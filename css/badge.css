@@ -1,0 +1,78 @@
+/* Two-color badge (inline-flex halves) */
+.badge--two {
+  display: inline-flex;
+  align-items: center;
+  font-weight: 600;
+  font-size: 0.78rem;
+  line-height: 1;
+  border-radius: 999px;      /* pill shape */
+  overflow: hidden;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+/* each half */
+.badge--two .badge__label,
+.badge--two .badge__value {
+  display: inline-block;
+  padding: 0.25em 0.6em;
+}
+
+/* default color variables (can be overridden per variant) */
+.badge--two {
+  --badge-label-bg: #333333;
+  --badge-label-color: #ffffff;
+  --badge-value-bg: #f0f0f0;
+  --badge-value-color: #111111;
+  --badge-gap: 0; /* if you want a small seam, set positive px */
+}
+
+/* apply variables */
+.badge--two .badge__label {
+  background: var(--badge-label-bg);
+  color: var(--badge-label-color);
+  border-right: var(--badge-gap) solid transparent;
+}
+
+.badge--two .badge__value {
+  background: var(--badge-value-bg);
+  color: var(--badge-value-color);
+}
+
+/* handy size modifier */
+.badge--two--sm { font-size: 0.7rem; }
+.badge--two--lg { font-size: 0.95rem; padding: 0.35em 0.8em; }
+
+/* Variants (examples) */
+.badge--two.badge--primary {
+  --badge-label-bg: #0d6efd;
+  --badge-label-color: #fff;
+  --badge-value-bg: #cfe2ff;
+  --badge-value-color: #04204a;
+}
+
+.badge--two.badge--success {
+  --badge-label-bg: #198754;
+  --badge-label-color: #fff;
+  --badge-value-bg: #d1efd9;
+  --badge-value-color: #073512;
+}
+
+.badge--two.badge--danger {
+  --badge-label-bg: #dc3545;
+  --badge-label-color: #fff;
+  --badge-value-bg: #ffd6da;
+  --badge-value-color: #3a0b0f;
+}
+
+/* if only label OR only value provided (fall back to single-color pill) */
+.badge--two.no-label .badge__label { display:none; }
+.badge--two.no-value .badge__value { display:none; }
+
+/* long text handling */
+.badge--two .badge__label,
+.badge--two .badge__value {
+  max-width: 20ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

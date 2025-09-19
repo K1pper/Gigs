@@ -1,0 +1,144 @@
+body {
+  max-width: 800px;
+  margin: auto;
+  padding: 1em;
+  line-height: 1.5;
+}
+
+/* header and footer areas */
+.menu { padding: 0; }
+.menu li { display: inline-block; }
+.article-meta, .menu a {
+  text-decoration: none;
+  background: #eee;
+  padding: 5px;
+  border-radius: 5px;
+}
+.menu, .article-meta, footer { text-align: center; }
+.title { font-size: 1.1em; }
+footer a { text-decoration: none; }
+hr {
+  border-style: dashed;
+  color: #ddd;
+}
+
+/* code */
+pre {
+  border: 1px solid #ddd;
+  box-shadow: 5px 5px 5px #eee;
+  padding: 1em;
+  overflow-x: auto;
+}
+code { background: #f9f9f9; }
+pre code { background: none; }
+
+/* misc elements */
+img, iframe, video { max-width: 100%; }
+main { hyphens: auto; }
+blockquote {
+  background: #f9f9f9;
+  border-left: 5px solid #ccc;
+  padding: 3px 1em 3px;
+}
+
+table {
+  margin: auto;
+  border-top: 1px solid #666;
+  border-bottom: 1px solid #666;
+}
+table thead th { border-bottom: 1px solid #ddd; }
+th, td { padding: 5px; }
+thead, tfoot, tr:nth-child(even) { background: #eee; }
+
+/* Two-color badge (inline-flex halves) */
+.badge--two {
+  display: inline-flex;
+  align-items: center;
+  font-weight: 600;
+  font-size: 0.78rem;
+  line-height: 1;
+  border-radius: 999px;      /* pill shape */
+  overflow: hidden;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+/* each half */
+.badge--two .badge__label,
+.badge--two .badge__value {
+  display: inline-block;
+  padding: 0.25em 0.6em;
+}
+
+/* default color variables (can be overridden per variant) */
+.badge--two {
+  --badge-label-bg: #333333;
+  --badge-label-color: #ffffff;
+  --badge-value-bg: #f0f0f0;
+  --badge-value-color: #111111;
+  --badge-gap: 0; /* if you want a small seam, set positive px */
+}
+
+/* apply variables */
+.badge--two .badge__label {
+  background: var(--badge-label-bg);
+  color: var(--badge-label-color);
+  border-right: var(--badge-gap) solid transparent;
+}
+
+.badge--two .badge__value {
+  background: var(--badge-value-bg);
+  color: var(--badge-value-color);
+}
+
+/* handy size modifier */
+.badge--two--sm { font-size: 0.7rem; }
+.badge--two--lg { font-size: 0.95rem; padding: 0.35em 0.8em; }
+
+/* Variants (examples) */
+.badge--two.badge--default {
+  --badge-label-bg: #eff1f3;
+  --badge-label-color: #000;
+  --badge-value-bg: #64748b;
+  --badge-value-color: #fff;
+}
+
+.badge--two.badge--info {
+  --badge-label-bg: #ecf3fc;
+  --badge-label-color: #000;
+  --badge-value-bg: #4486dd;
+  --badge-value-color: #fff;
+}
+
+.badge--two.badge--success {
+  --badge-label-bg: #e5f2e7;
+  --badge-label-color: #000;
+  --badge-value-bg: #3bad3b;
+  --badge-value-color: #fff;
+}
+
+.badge--two.badge--warning {
+  --badge-label-bg: #fef5ec;
+  --badge-label-color: #000;
+  --badge-value-bg: #f59e42;
+  --badge-value-color: #fff;
+}
+
+.badge--two.badge--danger {
+  --badge-label-bg: #f5e7e8;
+  --badge-label-color: #000;
+  --badge-value-bg: #d84747;
+  --badge-value-color: #fff;
+}
+
+/* if only label OR only value provided (fall back to single-color pill) */
+.badge--two.no-label .badge__label { display:none; }
+.badge--two.no-value .badge__value { display:none; }
+
+/* long text handling */
+.badge--two .badge__label,
+.badge--two .badge__value {
+  max-width: 20ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

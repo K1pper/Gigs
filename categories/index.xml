@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Categories on Gig reviews</title>
+    <link>https://example.org/categories/</link>
+    <description>Recent content in Categories on Gig reviews</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 13 Sep 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://example.org/categories/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bareknuckle Strollers</title>
+      <link>https://example.org/categories/bareknuckle-strollers/</link>
+      <pubDate>Sat, 13 Sep 2025 00:00:00 +0000</pubDate>
+      <guid>https://example.org/categories/bareknuckle-strollers/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Face Up</title>
+      <link>https://example.org/categories/face-up/</link>
+      <pubDate>Sat, 13 Sep 2025 00:00:00 +0000</pubDate>
+      <guid>https://example.org/categories/face-up/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>GBH</title>
+      <link>https://example.org/categories/gbh/</link>
+      <pubDate>Sat, 13 Sep 2025 00:00:00 +0000</pubDate>
+      <guid>https://example.org/categories/gbh/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Hydro Electric Nun</title>
+      <link>https://example.org/categories/hydro-electric-nun/</link>
+      <pubDate>Sat, 13 Sep 2025 00:00:00 +0000</pubDate>
+      <guid>https://example.org/categories/hydro-electric-nun/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>May Contain Nuts</title>
+      <link>https://example.org/categories/may-contain-nuts/</link>
+      <pubDate>Sat, 13 Sep 2025 00:00:00 +0000</pubDate>
+      <guid>https://example.org/categories/may-contain-nuts/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Old Radio</title>
+      <link>https://example.org/categories/old-radio/</link>
+      <pubDate>Sat, 13 Sep 2025 00:00:00 +0000</pubDate>
+      <guid>https://example.org/categories/old-radio/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The Click Clacks</title>
+      <link>https://example.org/categories/the-click-clacks/</link>
+      <pubDate>Sat, 13 Sep 2025 00:00:00 +0000</pubDate>
+      <guid>https://example.org/categories/the-click-clacks/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The Deploied</title>
+      <link>https://example.org/categories/the-deploied/</link>
+      <pubDate>Sat, 13 Sep 2025 00:00:00 +0000</pubDate>
+      <guid>https://example.org/categories/the-deploied/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The Insane</title>
+      <link>https://example.org/categories/the-insane/</link>
+      <pubDate>Sat, 13 Sep 2025 00:00:00 +0000</pubDate>
+      <guid>https://example.org/categories/the-insane/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Vomit</title>
+      <link>https://example.org/categories/vomit/</link>
+      <pubDate>Sat, 13 Sep 2025 00:00:00 +0000</pubDate>
+      <guid>https://example.org/categories/vomit/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>
